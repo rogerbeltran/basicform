@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Title Page</title>
+        <link rel="stylesheet" href="home.css">
+    </head>
+    <body>
+        <h2 id="student-title">Student Data</h2>
+        <br>
+        <form>
+            <label for="firstName"><b>First Name:</b></label><br> 
+            <input type="text" id="firstName" name="firstName"><br>
+            <label for="lastname"><b>Lastname:</b></label><br>
+            <input type="text" id="lastname" name="lastname"><br>
+            <label for="age"><b>Age:</b></label><br>
+            <input type="number" min="0" max="100" id="age" name="age"><br><br>
+            <input type="button" value="Sumbit" onclick="printFormValues(event)">
+            <input type="button" value="Clear" onclick="clearFormValues(event)">
+        </form>
+        <script src="home.js"></script>
+    </body>
+</html>
